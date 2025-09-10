@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Hash": "fmspwb8CR01skwh+goZXnqBSAdT6YzM9rEoJe6GChVA=",
+  "Source": "SecondTask",
+  "BasePath": "_content/SecondTask",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "SecondTask/wwwroot",
+      "Source": "SecondTask",
+      "ContentRoot": "/home/a/B1 tasks/SecondTask/SecondTask/wwwroot/",
+      "BasePath": "_content/SecondTask",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [],
+  "Endpoints": []
+}

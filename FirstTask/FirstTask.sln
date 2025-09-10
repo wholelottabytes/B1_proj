@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FirstTask", "FirstTask\FirstTask.csproj", "{F3BD6CFF-A57C-4A67-A11F-87005DEB5A9E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecondTask", "..\SecondTask\SecondTask\SecondTask.csproj", "{13A1871E-B2EF-4479-AF3A-19F92C3AA456}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F3BD6CFF-A57C-4A67-A11F-87005DEB5A9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3BD6CFF-A57C-4A67-A11F-87005DEB5A9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3BD6CFF-A57C-4A67-A11F-87005DEB5A9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3BD6CFF-A57C-4A67-A11F-87005DEB5A9E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13A1871E-B2EF-4479-AF3A-19F92C3AA456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13A1871E-B2EF-4479-AF3A-19F92C3AA456}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13A1871E-B2EF-4479-AF3A-19F92C3AA456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13A1871E-B2EF-4479-AF3A-19F92C3AA456}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

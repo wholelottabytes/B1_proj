@@ -1,0 +1,27 @@
+@model SecondTask.Models.UploadedFile
+
+<h2>Файл: @Model.FileName</h2>
+<a href="/Files/Export/@Model.Id">Экспорт в Excel</a>
+<table class="table">
+    <tr>
+        <th>Б/сч</th>
+        <th>Входящее сальдо Актив</th>
+        <th>Входящее сальдо Пассив</th>
+        <th>Обороты Дебет</th>
+        <th>Обороты Кредит</th>
+        <th>Исходящее сальдо Актив</th>
+        <th>Исходящее сальдо Пассив</th>
+    </tr>
+    @foreach(var acc in Model.Accounts)
+    {
+        <tr>
+            <td>@acc.AccountNumber</td>
+            <td>@acc.IncomingActive</td>
+            <td>@acc.IncomingPassive</td>
+            <td>@acc.TurnoverDebit</td>
+            <td>@acc.TurnoverCredit</td>
+            <td>@acc.OutgoingActive</td>
+            <td>@acc.OutgoingPassive</td>
+        </tr>
+    }
+</table>

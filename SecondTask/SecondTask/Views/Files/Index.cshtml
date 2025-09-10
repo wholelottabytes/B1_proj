@@ -1,0 +1,22 @@
+@model IEnumerable<SecondTask.Models.UploadedFile>
+
+<h2>Список загруженных файлов</h2>
+<a href="/Files/Upload">Загрузить новый файл</a>
+<table class="table">
+    <tr>
+        <th>Имя файла</th>
+        <th>Дата загрузки</th>
+        <th>Действия</th>
+    </tr>
+    @foreach(var file in Model)
+    {
+        <tr>
+            <td>@file.FileName</td>
+            <td>@file.UploadedAt</td>
+            <td>
+                <a href="/Files/Details/@file.Id">Просмотр</a> |
+                <a href="/Files/Export/@file.Id">Экспорт</a>
+            </td>
+        </tr>
+    }
+</table>
